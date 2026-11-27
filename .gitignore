@@ -1,5 +1,3 @@
-*.keras
-*.h5
-*.weights
-/kaggle/
-/tmp/
+dogs_vs_cats.keras
+.ipynb_checkpoints/
+__pycache__/
